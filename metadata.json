@@ -1,0 +1,6 @@
+{
+  "name": "Customer Service Assistant Builder",
+  "description": "Onboard your business and instantly generate a customer service chatbot tailored to your products, hours, locations, and delivery rules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-vibrant-coral: #FF6B35;
+  --color-vibrant-teal: #00D1B2;
+  --color-vibrant-teal-dark: #00A38B;
+  --color-vibrant-yellow: #FFD166;
+  --color-vibrant-bg: #F8F9FF;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-vibrant-bg);
+}
+
+.chat-bubble-ai {
+  background-color: var(--color-vibrant-coral);
+  color: #ffffff;
+  border-radius: 18px 18px 18px 4px;
+}
+
+.chat-bubble-user {
+  background-color: #f1f1f1;
+  color: #333333;
+  border-radius: 18px 18px 4px 18px;
+}
+
+.vibrant-btn {
+  background-color: var(--color-vibrant-teal);
+  border-bottom: 4px solid var(--color-vibrant-teal-dark);
+  color: #ffffff;
+  font-weight: 700;
+  transition: all 0.2s ease-in-out;
+}
+
+.vibrant-btn:hover {
+  background-color: #05e2c1;
+}
+
+.vibrant-input {
+  border: 2px solid #E5E7EB;
+  border-radius: 12px;
+  padding: 10px 14px;
+  transition: all 0.15s ease-in-out;
+}
+
+.vibrant-input:focus {
+  border-color: var(--color-vibrant-coral);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.15);
+}
+
